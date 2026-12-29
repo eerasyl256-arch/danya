@@ -1,0 +1,238 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Отчёт ЛПР №8</title><style>body{font:15px/1.5 Segoe UI,Arial,sans-serif;color:#172338;max-width:900px;margin:30px auto;padding:15px}h1{font-size:25px}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #b5c2d5;text-align:left}pre{white-space:pre-wrap;background:#eef2f8;padding:10px;overflow-wrap:anywhere}section{margin:18px 0}@media print{button{display:none}}</style><h1>ЛПР №8. Цикл с условием (while)</h1><p>Студент: Дмитриев Даниил<br>Группа: ПО-285<br>Дата: 29.12.2026, 13:20:39</p><h2>Итого: 100 / 100</h2><table><tr><th>Миссия</th><th>Баллы</th><th>Попытки</th></tr><tr><td>Робот на аккумуляторе</td><td>15 / 15</td><td>7</td></tr><tr><td>Конструктор кода</td><td>15 / 15</td><td>1</td></tr><tr><td>Отладка</td><td>20 / 20</td><td>3</td></tr><tr><td>Сумма цифр: трассировка</td><td>15 / 15</td><td>4</td></tr><tr><td>Консольные программы</td><td>20 / 20</td><td>3</td></tr><tr><td>Электронный замок</td><td>15 / 15</td><td>1</td></tr></table><section><h3>Робот на аккумуляторе</h3><b>Текущий код / действия</b><pre>int energy = 3;
+while (energy &gt;= 5)
+{
+    Console.WriteLine(energy);
+    energy -= 5;
+}
+Console.WriteLine(&quot;Стоп&quot;);</pre><b>Последняя проверка</b><pre>int energy = 3;
+while (energy &gt;= 5)
+{
+    Console.WriteLine(energy);
+    energy -= 5;
+}
+Console.WriteLine(&quot;Стоп&quot;);
+Заряды перед доставками: ; остаток 3
+PASS
+
+int energy = 5;
+while (energy &gt;= 5)
+{
+    Console.WriteLine(energy);
+    energy -= 5;
+}
+Console.WriteLine(&quot;Стоп&quot;);
+Заряды перед доставками: 5; остаток 0
+PASS
+
+int energy = 23;
+while (energy &gt;= 5)
+{
+    Console.WriteLine(energy);
+    energy -= 5;
+}
+Console.WriteLine(&quot;Стоп&quot;);
+Заряды перед доставками: 23, 18, 13, 8; остаток 3
+PASS</pre></section><section><h3>Конструктор кода</h3><b>Текущий код / действия</b><pre>int i = 5;
+while (i &gt; 0)
+{
+    Console.WriteLine(i);
+    i--;
+}
+Console.WriteLine(&quot;Старт!&quot;);</pre><b>Последняя проверка</b><pre>int i = 5;
+while (i &gt; 0)
+{
+    Console.WriteLine(i);
+    i--;
+}
+Console.WriteLine(&quot;Старт!&quot;);
+Вывод:
+5
+4
+3
+2
+1
+Старт!
+</pre></section><section><h3>Отладка</h3><b>Текущий код / действия</b><pre>A. Бесконечный журнал
+int i = 1;
+while (i &lt;= 5)
+{
+    Console.WriteLine(i);
+    i++;
+}
+
+B. Лишняя доставка
+int energy = int.Parse(Console.ReadLine());
+while (energy &gt;= 4)
+{
+    Console.WriteLine(energy);
+    energy -= 4;
+}
+Console.WriteLine(energy);
+
+C. Замерший ввод
+int value = int.Parse(Console.ReadLine());
+while (value != 0)
+{
+    Console.WriteLine(value);
+    value = int.Parse(Console.ReadLine());
+}
+</pre><b>Последняя проверка</b><pre>A. Бесконечный журнал
+int i = 1;
+while (i &lt;= 5)
+{
+    Console.WriteLine(i);
+    i++;
+}
+Ровно 5 итераций: PASS
+1
+2
+3
+4
+5
+
+
+B. Лишняя доставка
+int energy = int.Parse(Console.ReadLine());
+while (energy &gt;= 4)
+{
+    Console.WriteLine(energy);
+    energy -= 4;
+}
+Console.WriteLine(energy);
+Заряд 10: PASS
+10
+6
+2
+
+Заряд 4: PASS
+4
+0
+
+Заряд 3: PASS
+3
+
+
+C. Замерший ввод
+int value = int.Parse(Console.ReadLine());
+while (value != 0)
+{
+    Console.WriteLine(value);
+    value = int.Parse(Console.ReadLine());
+}
+
+7, 2, 0: PASS
+7
+2
+
+−3, 0: PASS
+-3
+
+Сразу 0: PASS
+</pre></section><section><h3>Сумма цифр: трассировка</h3><b>Текущий код / действия</b><pre>n=5832, digit=2, sum=2, next n=583
+n=583, digit=3, sum=5, next n=58
+n=58, digit=8, sum=13, next n=5
+n=5, digit=5, sum=18, next n=0</pre><b>Последняя проверка</b><pre>n=5832; digit=2; sum=2; next n=583
+n=583; digit=3; sum=5; next n=58
+n=58; digit=8; sum=13; next n=5
+n=5; digit=5; sum=18; next n=0</pre></section><section><h3>Консольные программы</h3><b>Текущий код / действия</b><pre>A. Сумма показаний датчика
+int sum = 0;
+int value = int.Parse(Console.ReadLine());
+while (value != 0)
+{
+    sum += value;
+    value = int.Parse(Console.ReadLine());
+}
+
+Console.WriteLine(sum);
+
+B. Сколько раз делится число?
+int n = int.Parse(Console.ReadLine());
+int count = 0;
+while (n &gt; 1)
+{
+    n /= 2;
+    count++;
+}
+Console.WriteLine(count);</pre><b>Последняя проверка</b><pre>A. Сумма показаний датчика
+int sum = 0;
+int value = int.Parse(Console.ReadLine());
+while (value != 0)
+{
+    sum += value;
+    value = int.Parse(Console.ReadLine());
+}
+
+Console.WriteLine(sum);
+Ввод: 3, 5, -2, 0: PASS
+6
+
+Ввод: 0: PASS
+0
+
+Ввод: 9, 0: PASS
+9
+
+Ввод: -4, -6, 3, 0: PASS
+-7
+
+Ввод: 2, 2, 2, 2, 0: PASS
+8
+
+
+B. Сколько раз делится число?
+int n = int.Parse(Console.ReadLine());
+int count = 0;
+while (n &gt; 1)
+{
+    n /= 2;
+    count++;
+}
+Console.WriteLine(count);
+n = 0: PASS
+0
+
+n = 1: PASS
+0
+
+n = 2: PASS
+1
+
+n = 10: PASS
+3
+
+n = 31: PASS
+4
+
+n = 64: PASS
+6
+</pre></section><section><h3>Электронный замок</h3><b>Текущий код / действия</b><pre>int pin = int.Parse(Console.ReadLine());
+while (pin != 4321)
+{
+    Console.WriteLine(&quot;Повторите&quot;);
+    pin = int.Parse(Console.ReadLine());
+}
+Console.WriteLine(&quot;Открыто&quot;);</pre><b>Последняя проверка</b><pre>int pin = int.Parse(Console.ReadLine());
+while (pin != 4321)
+{
+    Console.WriteLine(&quot;Повторите&quot;);
+    pin = int.Parse(Console.ReadLine());
+}
+Console.WriteLine(&quot;Открыто&quot;);
+PIN: 4321: PASS
+Открыто
+
+PIN: 1111 → 4321: PASS
+Повторите
+Открыто
+
+PIN: 1234 → 9999 → 4321: PASS
+Повторите
+Повторите
+Открыто
+
+PIN: 0 → 4320 → -1 → 4321: PASS
+Повторите
+Повторите
+Повторите
+Открыто
+</pre></section><h2>Вывод</h2><pre>.</pre><p>Учебная модель C#, не компилятор .NET. Баллы отражают проверки в тренажёре.</p></html>
